@@ -3,9 +3,7 @@ public:
     int minimumBuckets(string hamsters) {
         int n = hamsters.length();
 
-        if(n >= 2){
-            if((hamsters[0] == 'H' && hamsters[1] == 'H') || (hamsters[n-1] == 'H' && hamsters[n-2] == 'H')) return -1;
-        }
+
 
         int ind = 0;
         int min_bucket = 0;
