@@ -28,16 +28,13 @@ public:
                         buckets[ind - 1] = true;
                     
                     else return -1;
-                        
+                    
+                    min_bucket += 1;
                 }
             }
             ind++;
         }
 
-        for(int i = 0 ; i < n ; i++){
-            if(buckets[i]) min_bucket++;
-        }
-        
         return min_bucket;
     }
 };
