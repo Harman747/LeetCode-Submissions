@@ -2,9 +2,6 @@ class Solution {
 public:
     int minimumBuckets(string hamsters) {
         int n = hamsters.length();
-
-
-
         int ind = 0;
         int min_bucket = 0;
 
@@ -40,6 +37,7 @@ public:
         for(int i = 0 ; i < n ; i++){
             if(buckets[i]) min_bucket++;
         }
+        
         return min_bucket;
     }
 };
