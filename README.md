@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Harman747/LeetCode-Submissions/tree/master/0066-plus-one) |
 | [0168-excel-sheet-column-title](https://github.com/Harman747/LeetCode-Submissions/tree/master/0168-excel-sheet-column-title) |
 | [0268-missing-number](https://github.com/Harman747/LeetCode-Submissions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Harman747/LeetCode-Submissions/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/Harman747/LeetCode-Submissions/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Harman747/LeetCode-Submissions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/Harman747/LeetCode-Submissions/tree/master/0836-rectangle-overlap) |
@@ -501,4 +502,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/Harman747/LeetCode-Submissions/tree/master/0208-implement-trie-prefix-tree) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Harman747/LeetCode-Submissions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
